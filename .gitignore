@@ -1,0 +1,31 @@
+## .NET Build & Output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+publish/
+artifacts/
+TestResults/
+
+## IDE & User-specific files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+## Environment & Secret Configurations
+.env
+.env.*
+!.env.example
+appsettings.*.json
+!appsettings.Example.json
+
+## Logs & OS files
+*.log
+logs/
+.DS_Store
+Thumbs.db
